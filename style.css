@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    height: 80vh;
+}
+
+.box1 {
+    height: 45vh;
+    width: auto;
+    background-color: #1f2937;
+    font-weight: 200;
+    display: flex;   
+    align-items: center;
+    justify-content: center;
+    padding-left: 20px;
+    padding-left: 50px;
+    padding-right: 50px;
+    gap: 10px;
+
+}
+.header {
+  display: flex;
+  justify-content: space-between; 
+  align-items: center;           
+  padding: 10px 20px;
+  background: #1F2937;
+  padding-left: 50px;
+  padding-right: 50px;
+
+}
+
+
+.logo {
+  font-weight: bold;
+  font-size: x-large;
+  color: white;
+ 
+}
+
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.link {
+ color: white;         
+}
+
+
+.box1a {
+    height: 234px;
+    width: 234px;
+    display: flex;
+    flex-direction: column;
+
+     
+}
+
+
+.box1 h1{
+    color: aliceblue;
+    font-style:italic;
+
+}
+
+.box1 p {
+    color: aliceblue;
+    
+}
+
+.box1 button {
+    color: white;
+    background-color: rgb(24, 84, 222);
+    height: 25px;
+    width: 60px;
+    align-self: center;    
+}
+.box1I{
+    padding-right: 50px;
+}
+
+.box2 {
+    height: 25vh;
+    width: auto;
+    background-color: white;
+    display: flex;
+    gap: 15px;
+    padding: 40px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;   
+}
+
+.text{
+  text-align: center;
+  width: 130px;
+}
+.text1{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.box2a {
+    height: 100px;
+    width: 130px;
+    border: 2px solid #3882F6;
+    background-color: white;
+    border-radius: 15px;    
+}
+
+header{
+    size: 36px;
+    color:#1F2937;
+    font-weight:900;    
+}
+
+.box{
+    display: flex;
+    gap: 15px;    
+}
+
+.box3 {
+    height: 25vh;
+    background-color: rgba(231, 224, 224, 0.589);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.box3a{
+    color: 36px #1F2937;
+    width: 310px;
+    height: 100px;
+   
+    
+}
+
+.thor{
+    color: #1F2937;
+    font-weight: 900;
+    text-align: right;
+    margin-top: 0px;
+    font-style:oblique;
+}
+
+.box4 {
+    height: 25vh;
+    width: auto;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.last{
+    height: 100px;
+    width: 600px;
+    background-color:#1863f8 ;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.boxI{
+    color:white;
+    font-weight: 600;
+}
+
+.boxII{
+    color:white;
+}
+
+button{
+    height: 20px;
+    width: 70px;
+    border: 1px solid white;
+    color:white;
+    background-color: #1863f8;
+    border-radius: 5px;
+}
+
+
+
+
